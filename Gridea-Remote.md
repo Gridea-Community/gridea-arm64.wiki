@@ -1,11 +1,11 @@
 **适用版本：Gridea for ARM v0.1.8 或更高版本。** 本指南中的「Gridea」均指 Gridea for ARM，应用名称显示为 **Gridea for ARM64**
 
-Gridea Remote 可以让你用手机、平板或另一台电脑的浏览器编辑文章、调整部分站点设置，并让 Mac 上的 Gridea 生成和发布站点
+Gridea Remote 可以让你用手机、平板或另一台电脑的浏览器编辑文章、调整部分站点设置，并让 Mac 上的 Gridea 生成和发布站点。支持 PWA
 
 ## 开始前需要准备什么
 
 - **一台运行 Gridea for ARM v0.1.8 或更高版本的 Mac。** 同步、保存到 Mac 和发布时，Gridea 需要保持运行，Mac 需要唤醒并联网
-- **一个运行中继的环境。** 可以使用支持 Docker Compose 的服务器、NAS 或托管平台。部署时使用 Gridea Remote 提供的 Compose 配置，镜像为 `yyl125/gridea-remote-relay:latest`
+- **一个运行中继的环境。** 可以使用支持 Docker Compose 的服务器、NAS 或托管平台。部署时使用 Gridea Remote 提供的 Compose 配置安装 Gridea Remote Relay 服务，镜像为 `yyl125/gridea-remote-relay:latest`
 - **一个 Mac 和浏览器都能访问的 HTTPS 地址。** 部署平台提供的 HTTPS 地址可以直接使用。自行部署时，请配置有效的 HTTPS 证书，并让反向代理将请求转发至中继
 
 ## 首次启用与配对
@@ -29,6 +29,10 @@ Gridea Remote 可以让你用手机、平板或另一台电脑的浏览器编辑
 在 Mac 的「已授权设备」列表中，可以查看设备名称、浏览器、操作系统和授权时间。点铅笔图标可修改这台 Mac 上显示的设备名称
 
 「撤销授权」只影响所选浏览器。「撤销全部」会让所有浏览器重新配对，也会取消尚未使用的配对邀请
+
+## 更新镜像
+
+当`yyl125/gridea-remote-relay:latest`镜像有新版本时，请重新拉取镜像即可更新 Gridea Remote Relay 服务。有新版本镜像时，Gridea Remote 网站和 Gridea 的「远程」菜单中会提示
 
 ## 常见问题
 
