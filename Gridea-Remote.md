@@ -1,5 +1,3 @@
-# Gridea Remote
-
 ## 简体中文
 
 **适用版本：Gridea for ARM v0.1.8 或更高版本。** 本指南中的「Gridea」均指 Gridea for ARM，应用名称显示为 **Gridea for ARM64**
