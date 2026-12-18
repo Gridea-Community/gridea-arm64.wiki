@@ -381,7 +381,7 @@ Gridea for ARM64 使用独立的社区版本号，并在应用中显示构建编
 
 ## v0.1.7
 
-[查看发布说明](https://github.com/Gridea-Community/gridea-arm64/releases/tag/v0.1.7)
+**Build 59 · [查看发布说明](https://github.com/Gridea-Community/gridea-arm64/releases/tag/v0.1.7)**
 
 ### 文章全文搜索
 
